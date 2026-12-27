@@ -8,6 +8,19 @@
 
 **SANAD is an AI-powered academic platform for Egyptian universities. One system for students, teachers, supervisors and university admins: library, community, project centre, AI assistant and defence practice.**
 
+
+> **Your University. Your Projects. Your Future.**
+
+`React 19 · TypeScript · Hono · tRPC · Drizzle · PostgreSQL`
+
+- Academic library, student community and team-project center.
+- AI assistant and defense-practice surfaces as documented in the showcase.
+- Public visual case study; original application code remains private.
+
+**Scope:** Showcase repository, not the runnable backend. Features and counts remain described as project evidence, not independently measured current usage.
+
+[Homepage](01-home.jpg) · [Feature overview](02-features.jpg) · [User journey](03-journey.jpg) · [Telegram interface](04-telegram.jpg)
+
 <p align="center"><img src="01-home.jpg" width="760" alt="SANAD home page: Your University. Your Projects. Your Future."></p>
 
 <div dir="rtl" align="right">
